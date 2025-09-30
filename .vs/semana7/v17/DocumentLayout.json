@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\ejer3.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|solutionrelative:ejer3.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\ejer2.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|solutionrelative:ejer2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|semana7||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\semana7.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|solutionrelative:semana7.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\semana7.pyproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|888888fd-3c4a-40da-aefb-5ac10f5e8b30",
+      "RelativeMoniker": "D:0:0:{88393392-871B-4A85-A487-0FC0DBCD8E55}|semana7.pyproj|solutionrelative:semana7.pyproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|888888fd-3c4a-40da-aefb-5ac10f5e8b30"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ejer3.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\ejer3.py",
+              "RelativeDocumentMoniker": "ejer3.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\ejer3.py",
+              "RelativeToolTip": "ejer3.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-30T20:31:17.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ejer2.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\ejer2.py",
+              "RelativeDocumentMoniker": "ejer2.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\ejer2.py",
+              "RelativeToolTip": "ejer2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-30T20:09:01.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "semana7",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\semana7.pyproj",
+              "RelativeDocumentMoniker": "semana7.pyproj",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\semana7.pyproj",
+              "RelativeToolTip": "semana7.pyproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-30T20:24:16.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "semana7.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\semana7.py",
+              "RelativeDocumentMoniker": "semana7.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\semana 7.2\\semana7\\semana7.py",
+              "RelativeToolTip": "semana7.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-30T19:54:50.22Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
